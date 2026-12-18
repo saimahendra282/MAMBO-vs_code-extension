@@ -1,0 +1,70 @@
+{
+  "name": "mambo-music-player",
+  "displayName": "MAMBO",
+  "description": "Lightweight music player made for Matikanetannhauser fans, you can listen to Mambo songs right here in VS Code.",
+  "version": "0.1.0",
+  "publisher": "sunstromium",
+  "license": "MIT",
+  "icon": "media/logo.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/saimahendra282/MAMBO-vs_code-extension.git"
+  },
+  "homepage": "https://github.com/saimahendra282/MAMBO-vs_code-extension#readme",
+  "bugs": {
+    "url": "https://github.com/saimahendra282/MAMBO-vs_code-extension/issues"
+  },
+  "keywords": [
+    "music",
+    "music player",
+    "audio",
+    "mp3",
+    "umamusume",
+    "mambo",
+    "matikanetannhauser",
+    "anime",
+    "sidebar"
+  ],
+  "galleryBanner": {
+    "color": "#1e2a1b",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "mambo-player-container",
+          "title": "Mambo",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "mambo-player-container": [
+        {
+          "type": "webview",
+          "id": "mamboPlayer.view",
+          "name": "Mambo"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3"
+  }
+}
