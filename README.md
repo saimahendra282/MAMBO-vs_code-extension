@@ -2,6 +2,16 @@
 
 Lightweight music player made for Matikanetannhauser fans — listen to Mambo songs right here in VS Code.
 
+<p align="center">
+  <img src="./media/logo.png" alt="MAMBO Logo" width="180" />
+</p>
+
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=sunstromium.mambo-music-player">
+    <img src="https://img.shields.io/badge/VS%20Code-Marketplace-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code Marketplace" />
+  </a>
+</p>
+
 ## Features
 
 - **Sidebar Music Player**: Lives in your VS Code Activity Bar with a custom Mambo icon.
@@ -13,11 +23,12 @@ Lightweight music player made for Matikanetannhauser fans — listen to Mambo so
 
 ## How to Use
 
+![How to Use](./media/howto-use.gif)
+
 1. Click the **Mambo** icon in the left Activity Bar.
 2. Pick any track from the playlist or press **Play**.
 3. **Seek**: Click or drag anywhere across the animated duration bars.
 4. **Volume**: Hover over the volume bar, grab either side, and tilt it up or down to roll the volume.
-5. **Add Your Own Songs**: Drop `.mp3`, `.wav`, `.ogg`, `.flac`, `.m4a`, `.aac`, or `.webm` files into `media/music/` and reload VS Code.
 
 ## Contributing
 
